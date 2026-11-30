@@ -1,38 +1,57 @@
-# RPLA Student Portfolio
 
-## 📌 Deskripsi Proyek
-Repository ini merupakan bagian dari portofolio mahasiswa Rekayasa Perangkat Lunak Aplikasi (RPLA) yang berisi dokumentasi pembelajaran, pengembangan keterampilan, dan proyek di bidang teknologi perangkat lunak.
+<h1 align="center">Hi, I'm Fasya 👋</h1>
 
-## ❗ Permasalahan
-Mahasiswa membutuhkan sebuah media untuk mendokumentasikan hasil pembelajaran dan proyek yang telah dikerjakan agar kemampuan serta perkembangan keterampilannya dapat diketahui oleh orang lain.
+<h3 align="center">
+  Software Development Student | Web Developer
+</h3>
 
-## 💡 Solusi
-Repository ini dibuat sebagai tempat penyimpanan dan dokumentasi proyek pemrograman, sekaligus sebagai portofolio digital untuk memperlihatkan kemampuan dalam bidang pengembangan perangkat lunak.
+---
 
-## 🎯 Tujuan
-- Mendokumentasikan hasil pembelajaran.
-- Menampilkan proyek pengembangan aplikasi.
-- Mengembangkan kemampuan pemrograman.
-- Membangun portofolio profesional.
+## About Me
 
-## 🛠️ Teknologi
-- PHP
-- Laravel
-- MySQL
-- HTML
-- CSS
-- JavaScript
-- Git & GitHub
+Hello! I'm a Software Development student
+interested in Web Development and Software Engineering.
 
-## 📈 Hasil
-Repository ini menjadi wadah dokumentasi proyek dan perkembangan kemampuan dalam bidang Rekayasa Perangkat Lunak Aplikasi.
+- 🎓 Currently studying Software Development
+- 💻 Learning Laravel and PHP
+- 🗄️ Interested in Database Management
+- 🚀 Building web applications and CRUD projects
+- 🌱 Always learning new technologies
 
-## ▶️ Cara Menggunakan
-1. Buka repository GitHub ini.
-2. Pilih proyek yang ingin dipelajari.
-3. Baca dokumentasi pada README setiap proyek.
-4. Ikuti petunjuk instalasi yang tersedia.
+## Tech Stack
 
-## 👨‍💻 Author
-Fasya  
-Mahasiswa Rekayasa Perangkat Lunak Aplikasi
+### Core Tech Stacks
+
+<p>
+  <img src="https://skillicons.dev/icons?i=php,laravel,mysql" />
+</p>
+
+### Other Tech Stacks
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,mongodb,java" />
+</p>
+
+### Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=vscode,git,github,figma" />
+</p>
+
+---
+
+## Featured Projects
+
+- **SIDAK** – Population Data Management System
+- **Hotel CRUD** – Hotel Management Application
+- **PBW2** – Laravel Web Development Project
+
+---
+
+## Connect With Me
+
+<p>
+  <a href="https://github.com/USERNAME">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
